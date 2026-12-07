@@ -31,7 +31,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gabriela Pecora",
-    "statusAjustado": "Aguardando Go-live"
+    "statusAjustado": "Aguardando Go-live",
+    "pontoAtencao": ">Discussão das próximas prioridades após a conclusão das entregas da escala 5x2.",
+    "pontosAtencao": ">Discussão das próximas prioridades após a conclusão das entregas da escala 5x2."
   },
   {
     "ritm": "RITM0961877",
@@ -65,7 +67,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gabriela Pecora",
-    "statusAjustado": "Aguardando Go-live"
+    "statusAjustado": "Aguardando Go-live",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0766935",
@@ -99,7 +103,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Maria Fernanda",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0804645",
@@ -133,7 +139,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Marcos Suguimoto Silva",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0766910",
@@ -167,7 +175,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Maria Fernanda",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0768726",
@@ -201,7 +211,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Maria Fernanda",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0788226",
@@ -235,7 +247,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Maria Fernanda",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0792537",
@@ -269,7 +283,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Juliana Chibane",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0943736",
@@ -303,7 +319,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Jandira Da Silva Costa",
-    "statusAjustado": "Aguardando Go-live"
+    "statusAjustado": "Aguardando Go-live",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0788232",
@@ -337,7 +355,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Maria Fernanda Pereira Cezario Santos",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0788255",
@@ -371,7 +391,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Maria Fernanda",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0770760",
@@ -405,7 +427,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Maria Fernanda",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0827734",
@@ -439,7 +463,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gustavo",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0829486",
@@ -473,7 +499,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Juliana Da Silva Chibane",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0848256",
@@ -507,7 +535,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gustavo De Carvalho Oliveira",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0821609",
@@ -541,7 +571,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gustavo de Carvalho",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0837767",
@@ -575,7 +607,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gustavo De Carvalho Oliveira",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0807805",
@@ -609,7 +643,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Maria Fernanda",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM1002243",
@@ -643,7 +679,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "Temos como prioridade as demandas de L&O e o tema das escalas 5x2 e 12x36. Por esse motivo, esta RITM foi direcionada para o backlog e sua execução passou a depender da disponibilidade da fila frente às demais demandas priorizadas.",
     "solicitante": "Deise L. Rodrigues Grigol",
-    "statusAjustado": "Backlog"
+    "statusAjustado": "Backlog",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0902468",
@@ -677,7 +715,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gustavo De Carvalho Oliveira",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0816334",
@@ -711,7 +751,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Maria Fernanda",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0912373",
@@ -745,7 +787,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gustavo De Carvalho Oliveira",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0881725",
@@ -779,7 +823,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gustavo De Carvalho Oliveira",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0912893",
@@ -813,7 +859,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gustavo De Carvalho Oliveira",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0887545",
@@ -847,7 +895,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Carmen Arcos Carballa",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0908579",
@@ -881,7 +931,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gustavo De Carvalho Oliveira",
-    "statusAjustado": "Cancelada"
+    "statusAjustado": "Cancelada",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0829918",
@@ -915,7 +967,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Juliana Da Silva Chibane",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0837713",
@@ -949,7 +1003,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gustavo Oliveira",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0907925",
@@ -983,7 +1039,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gustavo De Carvalho Oliveira",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0871100",
@@ -1017,7 +1075,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gustavo De Carvalho Oliveira",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0881714",
@@ -1051,7 +1111,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gustavo De Carvalho Oliveira",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0889956",
@@ -1085,7 +1147,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gustavo De Carvalho Oliveira",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0788262",
@@ -1119,7 +1183,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Maria Fernanda",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0941694",
@@ -1153,7 +1219,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0870070",
@@ -1187,7 +1255,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gustavo De Carvalho Oliveira",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0888240",
@@ -1221,7 +1291,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gustavo De Carvalho Oliveira",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0901985",
@@ -1255,7 +1327,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gustavo De Carvalho Oliveira",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0943718",
@@ -1289,7 +1363,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM1009209",
@@ -1323,7 +1399,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0902510",
@@ -1357,7 +1435,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gustavo De Carvalho Oliveira",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0904719",
@@ -1391,7 +1471,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gustavo De Carvalho Oliveira",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0921766",
@@ -1425,7 +1507,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "Temos como prioridade as demandas de L&O e o tema das escalas 5x2 e 12x36. Por esse motivo, esta RITM foi direcionada para o backlog e sua execução passou a depender da disponibilidade da fila frente às demais demandas priorizadas.",
     "solicitante": "Gustavo de Carvalho",
-    "statusAjustado": "Backlog"
+    "statusAjustado": "Backlog",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0923834",
@@ -1459,7 +1543,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0947979",
@@ -1493,7 +1579,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0925870",
@@ -1527,7 +1615,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0974195",
@@ -1561,7 +1651,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "Temos como prioridade as demandas de L&O e o tema das escalas 5x2 e 12x36. Por esse motivo, esta RITM foi direcionada para o backlog e sua execução passou a depender da disponibilidade da fila frente às demais demandas priorizadas.",
     "solicitante": "Camila De Avila Soares",
-    "statusAjustado": "Backlog"
+    "statusAjustado": "Backlog",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0992450",
@@ -1595,7 +1687,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "Temos como prioridade as demandas de L&O e o tema das escalas 5x2 e 12x36. Por esse motivo, esta RITM foi direcionada para o backlog e sua execução passou a depender da disponibilidade da fila frente às demais demandas priorizadas.",
     "solicitante": "Renata Rodrigues Dos Santos",
-    "statusAjustado": "Backlog"
+    "statusAjustado": "Backlog",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0942810",
@@ -1629,7 +1723,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0978219",
@@ -1663,7 +1759,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0982902",
@@ -1697,7 +1795,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "Temos como prioridade as demandas de L&O e o tema das escalas 5x2 e 12x36. Por esse motivo, esta RITM foi direcionada para o backlog e sua execução passou a depender da disponibilidade da fila frente às demais demandas priorizadas.",
     "solicitante": "Gustavo de Carvalho",
-    "statusAjustado": "Backlog"
+    "statusAjustado": "Backlog",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM1009275",
@@ -1731,7 +1831,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "Temos como prioridade as demandas de L&O e o tema das escalas 5x2 e 12x36. Por esse motivo, esta RITM foi direcionada para o backlog e sua execução passou a depender da disponibilidade da fila frente às demais demandas priorizadas.",
     "solicitante": "Ana Maria Venancio Moreira De Franca",
-    "statusAjustado": "Backlog"
+    "statusAjustado": "Backlog",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0777441",
@@ -1765,7 +1867,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Gustavo de Carvalho",
-    "statusAjustado": "Aguardando Go-live"
+    "statusAjustado": "Aguardando Go-live",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0925938",
@@ -1799,7 +1903,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "Temos como prioridade as demandas de L&O e o tema das escalas 5x2 e 12x36. Por esse motivo, esta RITM foi direcionada para o backlog e sua execução passou a depender da disponibilidade da fila frente às demais demandas priorizadas.",
     "solicitante": "Vanessa Aparecida De Paula Santos",
-    "statusAjustado": "Homologação"
+    "statusAjustado": "Homologação",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0973980",
@@ -1833,7 +1939,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "Temos como prioridade as demandas de L&O e o tema das escalas 5x2 e 12x36. Por esse motivo, esta RITM foi direcionada para o backlog e sua execução passou a depender da disponibilidade da fila frente às demais demandas priorizadas.",
     "solicitante": "Bernardo Galvao Camargo",
-    "statusAjustado": "Backlog"
+    "statusAjustado": "Backlog",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0984880",
@@ -1867,7 +1975,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "",
-    "statusAjustado": "Cancelada"
+    "statusAjustado": "Cancelada",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0936626",
@@ -1901,7 +2011,9 @@
     "solicitanteCancelamento": "Isabela Boechat",
     "motivoBacklog": "",
     "solicitante": "",
-    "statusAjustado": "Cancelada"
+    "statusAjustado": "Cancelada",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0963354",
@@ -1935,7 +2047,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0976765",
@@ -1969,7 +2083,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "",
-    "statusAjustado": "Cancelada"
+    "statusAjustado": "Cancelada",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0943800",
@@ -2003,7 +2119,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "Temos como prioridade as demandas de L&O e o tema das escalas 5x2 e 12x36. Por esse motivo, esta RITM foi direcionada para o backlog e sua execução passou a depender da disponibilidade da fila frente às demais demandas priorizadas.",
     "solicitante": "Vanessa Aparecida De Paula Santos",
-    "statusAjustado": "Backlog"
+    "statusAjustado": "Backlog",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM0970029",
@@ -2037,7 +2155,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "Temos como prioridade as demandas de L&O e o tema das escalas 5x2 e 12x36. Por esse motivo, esta RITM foi direcionada para o backlog e sua execução passou a depender da disponibilidade da fila frente às demais demandas priorizadas.",
     "solicitante": "Camila De Avila Soares",
-    "statusAjustado": "Backlog"
+    "statusAjustado": "Backlog",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM1006489",
@@ -2071,7 +2191,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "Temos como prioridade as demandas de L&O e o tema das escalas 5x2 e 12x36. Por esse motivo, esta RITM foi direcionada para o backlog e sua execução passou a depender da disponibilidade da fila frente às demais demandas priorizadas.",
     "solicitante": "Deise L. Rodrigues Grigol",
-    "statusAjustado": "Backlog"
+    "statusAjustado": "Backlog",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM1006494",
@@ -2105,7 +2227,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "Temos como prioridade as demandas de L&O e o tema das escalas 5x2 e 12x36. Por esse motivo, esta RITM foi direcionada para o backlog e sua execução passou a depender da disponibilidade da fila frente às demais demandas priorizadas.",
     "solicitante": "Renata Rodrigues Dos Santos",
-    "statusAjustado": "Backlog"
+    "statusAjustado": "Backlog",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM1019832",
@@ -2139,7 +2263,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Ana Maria Venancio Moreira De Franca",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM1022675",
@@ -2173,7 +2299,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Ana Maria Venancio Moreira De Franca",
-    "statusAjustado": "Homologação"
+    "statusAjustado": "Homologação",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM1024342",
@@ -2207,7 +2335,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "Camila de Avila",
-    "statusAjustado": "Aguardando Go-live"
+    "statusAjustado": "Aguardando Go-live",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM1031620",
@@ -2241,7 +2371,9 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "",
     "solicitante": "",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   },
   {
     "ritm": "RITM1036574",
@@ -2275,6 +2407,8 @@
     "solicitanteCancelamento": "",
     "motivoBacklog": "Temos como prioridade as demandas de L&O e o tema das escalas 5x2 e 12x36. Por esse motivo, esta RITM foi direcionada para o backlog e sua execução passou a depender da disponibilidade da fila frente às demais demandas priorizadas.",
     "solicitante": "Jandira Da Silva Costa",
-    "statusAjustado": "Produção"
+    "statusAjustado": "Produção",
+    "pontoAtencao": "",
+    "pontosAtencao": ""
   }
 ]
