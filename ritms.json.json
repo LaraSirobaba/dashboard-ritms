@@ -1161,7 +1161,7 @@
         "dataCancelamento":  "",
         "motivoCancelamento":  "",
         "solicitanteCancelamento":  "",
-        "motivoBacklog":  "Temos como prioridade as demandas de L\u0026O e o tema das escalas 5x2 e 12x36. Por esse motivo, esta RITM foi direcionada para o backlog e sua execução passou a depender da disponibilidade da fila frente às demais demandas priorizadas.",
+        "motivoBacklog":  "",
         "acaoNecessaria":  "07/12 - Glaucia verificando se é possivel fazer o Go Live antes do fechamento da Folha\nVinculado ao RITM0943736\nSolicitada à equipe de Folha a análise dos impactos do atraso desta entrega devido às prioridades de L\u0026O. Deise informou prazo para janeiro/2027, e foi solicitado validar se a implementação deve ocorrer antes do fechamento da folha ou se pode ser realizada posteriormente, detalhando os impactos em caso de atraso.Resp.: Deise(Folha) - 10/11",
         "solicitante":  "Jandira Da Silva Costa",
         "statusAjustado":  "Homologação",
